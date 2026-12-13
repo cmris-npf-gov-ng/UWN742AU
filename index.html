@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nigeria Police Force - Certificate Validation</title>
+    <style>
+        /* Base Styling reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f7f9fb;
+            color: #111111;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Top Header Bar */
+        header {
+            background-color: #293a4c;
+            color: #ffffff;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        /* Logo uses your uploaded police.png file */
+        .police-logo {
+            width: 52px;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .header-titles {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header-titles h1 {
+            font-size: 1.35rem;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            line-height: 1.2;
+        }
+
+        .header-titles p {
+            font-size: 0.95rem;
+            color: #cbd5e1;
+            font-weight: 400;
+            margin-top: 1px;
+        }
+
+        /* Responsive Mobile Hamburger Menu Icon */
+        .menu-btn {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 26px;
+            height: 18px;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .menu-btn span {
+            display: block;
+            height: 3px;
+            width: 100%;
+            background-color: #ffffff;
+            border-radius: 2px;
+        }
+
+        /* Page Layout Container */
+        .main-container {
+            width: 100%;
+            max-width: 480px;
+            padding: 32px 20px;
+        }
+
+        /* Page Headline */
+        .page-headline {
+            font-size: 2.1rem;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 28px;
+            letter-spacing: -0.5px;
+        }
+
+        /* Validation Card */
+        .details-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 28px 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(0, 0, 0, 0.02);
+        }
+
+        /* Card Header & Approved Status Badge */
+        .card-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+
+        .card-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #000000;
+            line-height: 1.3;
+        }
+
+        .status-badge {
+            background-color: #22c55e;
+            color: #ffffff;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        /* Metadata List Table Alignment */
+        .info-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .info-row {
+            display: flex;
+            align-items: flex-start;
+            font-size: 0.98rem;
+            line-height: 1.4;
+        }
+
+        .info-label {
+            color: #555555;
+            width: 155px; /* Perfect uniform alignment */
+            flex-shrink: 0;
+            font-weight: 400;
+        }
+
+        .info-value {
+            color: #000000;
+            font-weight: 500;
+            word-break: break-all;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="header-brand">
+            <!-- Ensure police.png is saved in the same directory -->
+            <img src="police.png" alt="Nigeria Police Logo" class="police-logo">
+            <div class="header-titles">
+                <h1>Nigeria Police Force</h1>
+                <p>Central Motor Registry (CMR)</p>
+            </div>
+        </div>
+        <button class="menu-btn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <h2 class="page-headline">Certificate Validation</h2>
+
+        <!-- Details Card -->
+        <section class="details-card">
+            <div class="card-header-row">
+                <h3 class="card-title">Details - Motor Vehicle Information Request</h3>
+                <span class="status-badge">Approved</span>
+            </div>
+
+            <!-- Details List Grid -->
+            <div class="info-grid">
+                <div class="info-row">
+                    <span class="info-label">Name of Owner:</span>
+                    <span class="info-value">Okafor Ejikeme Linus Chidozie</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Licence Number:</span>
+                    <span class="info-value">UWN742AU</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Make:</span>
+                    <span class="info-value">Honda</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Model:</span>
+                    <span class="info-value">CR-V</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Type:</span>
+                    <span class="info-value">Suv</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Colour:</span>
+                    <span class="info-value">Green</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Certificate Number:</span>
+                    <span class="info-value">CMR/01/04/24/00923412</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Issue Date:</span>
+                    <span class="info-value">11-12-2026</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
